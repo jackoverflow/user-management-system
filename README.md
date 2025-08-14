@@ -781,3 +781,5 @@ If you encounter any issues or have questions:
 - User registration and listing functionality
 - PostgreSQL integration with Prisma
 - Responsive design with Tailwind CSS
+#   u s e r - m a n a g e m e n t - s y s t e m  
+ 
